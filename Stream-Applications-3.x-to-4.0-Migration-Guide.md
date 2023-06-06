@@ -13,6 +13,11 @@ First of all, the following versions are now required:
 * Spring Cloud Functions 4.0.x
 * Spring Cloud Stream 4.0.x
 
-## Next Thing
+## Properties
 _TODO - Metrics properties_
+
+## Replacements
+
+## Removals
+
 ...
