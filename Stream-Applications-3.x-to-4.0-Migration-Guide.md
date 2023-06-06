@@ -7,9 +7,11 @@
 
 First of all, the following versions are now required:
 * Java 17
-* Spring Framework 6.x
-* Spring Boot 3.x
-* Spring Integration 6.x
+* Spring Framework 6.0.x
+* Spring Boot 3.0.x
+* Spring Integration 6.0.x
+* Spring Cloud Functions 4.0.x
+* Spring Cloud Stream 4.0.x
 
 ## Next Thing
 
