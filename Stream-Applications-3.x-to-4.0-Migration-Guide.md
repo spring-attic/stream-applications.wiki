@@ -14,5 +14,5 @@ First of all, the following versions are now required:
 * Spring Cloud Stream 4.0.x
 
 ## Next Thing
-
+_TODO - Metrics properties_
 ...
