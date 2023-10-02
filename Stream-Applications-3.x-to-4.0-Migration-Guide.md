@@ -20,4 +20,9 @@ _TODO - Metrics properties_
 
 ## Removals
 
+TODO: apps metadata plugin has moved...
+
+TODO: AWS changes 
+
+TODO: SCSt changes???
 ...
