@@ -49,10 +49,6 @@ Be sure that you use the `3.x` format when configuring the latest stream apps.
 The metadata plugin used to generate the application docs and metadata has moved from it's [original location](https://github.com/spring-cloud/spring-cloud-dataflow-apps-plugin) to the [Stream Applications](https://github.com/spring-cloud/stream-applications/tree/main/spring-cloud-dataflow-apps-plugin) repository.
 The Maven coordinates of the published plugin are unchanged and therefore this is only important if you need access to the source code (extend or use it directly in your own applications).
 
-## Removals
-
-TODO (if any ??)
-
 ## AWS Support Changes 
 
 The AWS S3 source and sink applications, and DynamoDB Metadata store, are now based on the AWS SDK v2, latest Spring Integration for AWS and an auto-configuration for AWS services in the Spring Cloud AWS.
